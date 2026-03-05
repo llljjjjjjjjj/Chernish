@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Luxury Face Serum",
+      "category": "Skincare",
+      "description": "Premium anti-aging serum with gold particles and vitamin C for radiant, youthful skin",
+      "price": 129.99,
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "LED Face Mask Pro",
+      "category": "Beauty Devices",
+      "description": "Professional-grade LED therapy mask with 7 colors for various skin treatments",
+      "price": 299.99,
+      "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Cavitation Device",
+      "category": "Body Care",
+      "description": "Ultrasonic cavitation device for body contouring and cellulite reduction",
+      "price": 459.99,
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "name": "Hydra Facial System",
+      "category": "Beauty Devices",
+      "description": "Complete hydradermabrasion system for deep cleansing and hydration",
+      "price": 549.99,
+      "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&h=400&fit=crop",
+      "inStock": false
+    },
+    {
+      "id": 5,
+      "name": "Microcurrent Wand",
+      "category": "Anti-Aging",
+      "description": "Advanced microcurrent technology for facial lifting and toning",
+      "price": 199.99,
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "name": "Gold Eye Patches",
+      "category": "Skincare",
+      "description": "Luxurious 24K gold collagen eye patches for reducing dark circles and puffiness",
+      "price": 49.99,
+      "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 7,
+      "name": "RF Skin Tightening",
+      "category": "Beauty Devices",
+      "description": "Radio frequency device for non-invasive skin tightening and wrinkle reduction",
+      "price": 389.99,
+      "image": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 8,
+      "name": "Diamond Peel Kit",
+      "category": "Exfoliation",
+      "description": "Professional microdermabrasion system with diamond tips for smooth, glowing skin",
+      "price": 279.99,
+      "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=400&fit=crop",
+      "inStock": true
+    },
+    {
+      "id": 9,
+      "name": "Oxygen Infusion Spray",
+      "category": "Skincare",
+      "description": "Portable oxygen and vitamin infusion device for instant skin rejuvenation",
+      "price": 159.99,
+      "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&h=400&fit=crop",
+      "inStock": false
+    }
+  ]
+}
